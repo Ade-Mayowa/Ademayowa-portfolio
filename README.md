@@ -9,8 +9,9 @@ Self-taught data analyst with a Quantity Surveying foundation, now delivering im
 - Google Sheets
 
 ## My Projects
--[Adidas Sales Analysis](https://github.com/Ade-Mayowa/Adidas-sale/blob/main/Adidas%20Dashboard%20Screenshot%20.png)
-
+ -[Adidas Sales Analysis](https://github.com/Ade-Mayowa/Adidas-sale/blob/main/Adidas%20Dashboard%20Screenshot%20.png)
+ -[McDonald's Sales Analysis]
+ 
 ## Currently learning
 - Advanced SQL
 - Python for Data science
