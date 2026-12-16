@@ -9,6 +9,7 @@ Self-taught data analyst with a Quantity Surveying foundation, now delivering im
 - Google Sheets
 
 ## My Projects
+-Adidas Sales Analysis
 
 ## Currently learning
 - Advanced SQL
